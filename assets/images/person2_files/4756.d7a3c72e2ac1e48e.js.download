@@ -1,0 +1,2 @@
+"use strict";(self.rspackChunkglobal_nav=self.rspackChunkglobal_nav||[]).push([[4756],{20443(e,r){var n=Symbol.for("react.transitional.element");function a(e,r,a){var l=null;if(void 0!==a&&(l=""+a),void 0!==r.key&&(l=""+r.key),"key"in r)for(var o in a={},r)"key"!==o&&(a[o]=r[o]);else a=r;return{$$typeof:n,type:e,key:l,ref:void 0!==(r=a.ref)?r:null,props:a}}r.Fragment=Symbol.for("react.fragment"),r.jsx=a,r.jsxs=a},40159(e,r,n){e.exports=n(20443)}}]);
+//# sourceMappingURL=4756.d7a3c72e2ac1e48e.js.map

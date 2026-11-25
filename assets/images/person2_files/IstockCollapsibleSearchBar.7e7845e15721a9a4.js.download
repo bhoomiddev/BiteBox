@@ -1,0 +1,2 @@
+"use strict";(self.rspackChunksearch_bar=self.rspackChunksearch_bar||[]).push([[9710],{5579(e,r,s){s.r(r);var a=s(159);s(3085);var c=s(2690),l=s(401),u=s(1031),t=s(1925),h=s(7618);let C=(0,c.A)(h.C3,h.$j.ISTOCK_COLLAPSIBLE_SEARCH_BAR,e=>{let{siteName:r,user:s,config:c,locale:h}=e,C=(0,t.A)(r,c);return(0,a.jsx)(l.bb,{config:C,locale:h,siteName:r,user:s,children:(0,a.jsx)(u.Lu,{})})});s.d(r,{},{default:C})}}]);
+//# sourceMappingURL=IstockCollapsibleSearchBar.7e7845e15721a9a4.js.map
