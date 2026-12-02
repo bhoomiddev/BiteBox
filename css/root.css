@@ -243,7 +243,7 @@ background: linear-gradient(90deg, rgba(142, 42, 155, 1) 0%, rgba(87, 199, 133, 
     /* font-size: 45px; */
 }
     
-}
+
 
 .para{
     font-size: 22px;
@@ -257,7 +257,7 @@ background: linear-gradient(90deg, rgba(142, 42, 155, 1) 0%, rgba(87, 199, 133, 
     font-size: 22px;
 }
     
-}
+
 
 .para strong{
     color:blueviolet;
@@ -669,6 +669,40 @@ main>hr{
     background:darkorchid;
 }
 
+/* CONTACT FORM AND MAP ALIGNMENT */
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+/* Keep existing contact form design */
+
+.contact-section {
+    flex: 1;
+}
+
+/* MAP RIGHT SIDE */
+
+.contact-map {
+    flex: 1;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 200px;
+    border:#920099;
+    border-radius: 12px;
+    background: darkmagenta; 
+}
+
+
 
 
 
@@ -795,93 +829,527 @@ main>hr{
 }
 
 
+
+/* registration page */
+
+
+
+/* REGISTRATION PAGE */
+
+.registration-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #F5F5DC, #E8EFD9, #C9DDAF);
+}
+
+/* REGISTRATION CARD */
+
+.registration-card {
+    width: 100%;
+    max-width: 850px;
+    background: #920099;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 12px 35px rgba(80, 0, 80, 0.2);
+    box-sizing: border-box;
+    transition: 0.3s ease;
+}
+
+.registration-card:hover {
+    box-shadow: 0 18px 40px rgba(80, 0, 80, 0.3);
+}
+
+/* HEADING */
+
+.registration-card h1 {
+    color: white;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.registration-subtitle {
+    color: #F5F5DC;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* TWO COLUMN FORM */
+
+.registration-card form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 25px;
+    row-gap: 5px;
+}
+
+/* LABELS */
+
+.registration-card form > label {
+    display: block;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* INPUT FIELDS */
+
+.registration-card input:not([type="radio"]),
+.registration-card textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 2px solid transparent;
+    border-radius: 9px;
+    font-size: 15px;
+    background: #FFFFFF;
+    box-sizing: border-box;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* INPUT HOVER */
+
+.registration-card input:not([type="radio"]):hover,
+.registration-card textarea:hover {
+    border-color: #A9C88B;
+}
+
+/* INPUT FOCUS */
+
+.registration-card input:focus,
+.registration-card textarea:focus {
+    border-color: #A9C88B;
+    box-shadow: 0 0 0 4px rgba(169, 200, 139, 0.2);
+    transform: translateY(-2px);
+}
+
+/* GENDER */
+
+.registration-card form > div {
+    min-width: 0;
+}
+
+.gender-group {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.gender-group label {
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+}
+
+.gender-group input {
+    accent-color: #A9C88B;
+    cursor: pointer;
+}
+
+/* ADDRESS */
+
+.registration-card textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* FULL WIDTH ITEMS */
+
+.registration-card form > div:has(textarea),
+.registration-card .register-btn,
+.registration-card .login-text {
+    grid-column: 1 / -1;
+}
+
+/* REGISTER BUTTON */
+
+.register-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #A9C88B;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 9px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+    background: #8EAF70;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.2);
+}
+
+.register-btn:active {
+    transform: scale(0.98);
+}
+
+/* LOGIN LINK */
+
+.login-text {
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.login-text a {
+    color: #A9C88B;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
  /* -----------------------end----------------------------- */
 
- @media (max-width: 768px){
-    .navbar{
+
+/* =================================
+   TABLET RESPONSIVE
+   ================================= */
+
+@media (max-width: 1024px) {
+
+    /* Navbar */
+    .navbar {
         flex-direction: column;
         gap: 15px;
-
     }
 
-    .navlinks{
+    .navlinks {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 8px;
+        gap: 12px;
     }
 
-    .Welcome-Section{
-        min-height: 300px;
-    }
-    #heading{
-        font-size: 30px;
-
-    }
-    .featured-section,
-    .review-section{
-        grid-template-columns: 1fr 1fr;
-
-    }
-    .offer-section{
-        flex-direction: column;
-        text-align: center;
-    }
-    .offer-content h2{
-        font-size: 27px;
+    .login-link {
+        margin-left: 5px;
     }
 
-    .newsletter-section{
-        flex-direction: column;
-    }
-     .section-title{
-        font-size: 27px;
-     }
-
- }
-
- 
- @media (max-width: 430px){
-    .navbar{
-        flex-direction: column;
-        gap: 15px;
-
+    /* Welcome section */
+    .Welcome-Section {
+        min-height: 350px;
     }
 
-    .navlinks{
+    .heading {
+        font-size: 32px;
+        white-space: normal;
+    }
+
+    .para {
+        font-size: 19px;
         flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
     }
 
-    .Welcome-Section{
-        min-height: 300px;
-    }
-    #heading{
-        font-size: 30px;
-
-    }
+    /* Cards */
     .featured-section,
-    .review-section{
+    .review-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        padding: 30px 4%;
+    }
+
+    .card .button {
+        width: auto;
+    }
+
+    /* Offer */
+    .offer-section {
+        padding: 35px 5%;
+        gap: 20px;
+    }
+
+    /* Footer */
+    .footer-div {
+        gap: 40px;
+        flex-wrap: wrap;
+    }
+
+    /* Contact */
+    .contact-container {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .contact-section {
+        width: 100%;
+        min-height: auto;
+        padding: 10px;
+    }
+
+    .contact-section form {
+        max-width: 600px;
+    }
+
+    .contact-map {
+        width: 100%;
+    }
+
+    .contact-map iframe {
+        width: 100%;
+        height: 400px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+   ================================= */
+
+@media (max-width: 600px) {
+
+    /* Main */
+    main {
+        padding: 30px 4%;
+    }
+
+    /* Navbar */
+    .navbar-container {
+        padding: 12px 4%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .navlinks {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .navlink {
+        font-size: 14px;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+
+    /* Welcome section */
+    .Welcome-Section {
+        min-height: 280px;
+        padding: 30px 15px;
+    }
+
+    .heading {
+        font-size: 25px;
+        white-space: normal;
+    }
+
+    .para {
+        font-size: 16px;
+    }
+
+    /* Section titles */
+    .section-title {
+        font-size: 25px;
+        margin: 25px 0;
+    }
+
+    /* Featured and review cards */
+    .featured-section,
+    .review-section {
         grid-template-columns: 1fr;
-
+        padding: 25px 4%;
+        gap: 20px;
     }
-    .offer-section{
+
+    .card img {
+        height: 190px;
+    }
+
+    .card .button {
+        width: auto;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+
+    /* Offer section */
+    .offer-section {
+        margin: 20px 4%;
+        padding: 30px 20px;
         flex-direction: column;
         text-align: center;
     }
-    .offer-content h2{
-        font-size: 27px;
+
+    .offer-content h2 {
+        font-size: 25px;
     }
 
-    .newsletter-section{
+    .offer-content p {
+        font-size: 15px;
+    }
+
+    .offer-image {
+        max-width: 100%;
+        height: 200px;
+    }
+
+    /* Newsletter */
+    .newsletter-section {
         flex-direction: column;
+        padding: 30px 5%;
+        text-align: center;
     }
-     .section-title{
+
+    .newsletter-content h2 {
+        font-size: 24px;
+    }
+
+    .newsletter-form {
+        width: 100%;
+    }
+
+    .newsletter-form form {
+        flex-direction: column;
+        border-radius: 15px;
+    }
+
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+    }
+
+    /* Footer */
+    .footer-div {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        justify-content: center;
+    }
+
+    /* About */
+    .about-section {
+        margin: 20px 3%;
+        padding: 25px 5%;
+    }
+
+    .about-section h2 {
+        font-size: 25px;
+    }
+
+    .about-section div {
+        font-size: 15px;
+        padding: 10px;
+    }
+
+    /* Contact */
+    .contact-container {
+        padding: 10px;
+        margin: 20px auto;
+        gap: 20px;
+    }
+
+    .contact-section {
+        padding: 0;
+    }
+
+    .contact-section form {
+        padding: 22px;
+    }
+
+    .contact-section h1 {
+        font-size: 25px;
+    }
+
+    .contact-map iframe {
+        height: 300px;
+    }
+
+    /* Login */
+    .login-card {
+        padding: 25px;
+    }
+
+    .login-card h1 {
         font-size: 27px;
-     }
+    }
 
- }
+    /* Registration */
+    .registration-card {
+        padding: 25px;
+    }
+
+    .registration-card form {
+        grid-template-columns: 1fr;
+    }
+
+    .registration-card form > div:has(textarea),
+    .registration-card .register-btn,
+    .registration-card .login-text {
+        grid-column: 1;
+    }
+
+    .registration-card h1 {
+        font-size: 26px;
+    }
+}
 
 
+/* =================================
+   SMALL MOBILE
+   ================================= */
 
+@media (max-width: 400px) {
 
+    .logo {
+        font-size: 20px;
+    }
+
+    .navlinks {
+        gap: 7px;
+    }
+
+    .navlink {
+        font-size: 13px;
+    }
+
+    .heading {
+        font-size: 22px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .contact-section form {
+        padding: 18px;
+    }
+
+    .contact-map iframe {
+        height: 250px;
+    }
+
+    .login-card,
+    .registration-card {
+        padding: 20px;
+    }
+}
