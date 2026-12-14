@@ -4,166 +4,204 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>BiteBox-Cart</title>
+    <link rel="stylesheet" href="./css/root.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-        <div>
-            <h1><img src="./assets/images/logo.jpg" height="40" width="40"><mark>BiteBox</mark></h1>
-            <a href="index.html">Home</a>
-            |
-            <a href="Menu.html">Menu</a>
-            |
-            <a href="About.html">About</a>
-            |
-            <a href="Services.html"> Services</a>
-            |
-            <a href="Contact.html">Contact</a>
+     <nav class="navbar-container">
+        <div class="navbar">
+            <h1 class="logo"><img src="./assets/images/logo.jpg" height="30" width="40"><span>BiteBox</span></h1>
+           
+            <div class="navlinks">
+            <a class="navlink" href="index.html">Home</a>
+            
+            <a class="navlink" href="Menu.html">Menu</a>
+            
+            <a class="navlink" href="About.html">About</a>
+        
+            
+            <a  class="navlink" href="Services.html"> Services</a>
+            
+            <a class="navlink" href="Contact.html">Contact</a>
 
 
-            <a href="./Login.html"><button>Login</button></a>
+            <a  href="./Login.html" class="login-link"><button  class="btn">Login</button></a>
 
+            </div>
 
         </div>
     </nav>
 
+<!-- MAIN SECTION -->
 
-    </header>
+<main class="cart-page">
 
-    <!-- main section -->
-    <main>
+    <!-- CART SECTION -->
+    <section class="cart-section">
 
-        <section>
-            <h2>My Cart</h2>
-            <p>Review your food items before placing the Order.</p>
+        <h2 class="cart-title">My Cart</h2>
+        <p class="cart-subtitle">Review your food items before placing the Order.</p>
 
-            <!-- cart itmes -->
+        <!-- CART ITEMS -->
+        <div class="cart-items">
 
-            <div>
-                <!-- food item one -->
-                <article>
-                    <img src="./assets/images/pizzaindex.jpg" alt="Pizza" height="300" width="300">
+            <!-- FOOD ITEM ONE -->
+            <article class="cart-item">
+
+                <img src="./assets/images/pizzaindex.jpg" alt="Pizza" height="300" width="300">
+
+                <div class="cart-details">
                     <h2>Pizza</h2>
-                    <p>
+
                     <ul>
-                        <li> Panir Tikka</li>
+                        <li>Panir Tikka</li>
                         <li>White Sauce</li>
                         <li>Vegetarian/Vegan Patties</li>
                     </ul>
-                    </p>
-                    <p>Rs.<del>499</del> / <strong>249</strong></p>
 
-                </article>
+                    <p>Rs. <del>499</del> / <strong>249</strong></p>
+                </div>
 
-                <!-- second food  -->
-                <article>
-                  <img src="./assets/images/burgerindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Classic Burger</h2>
-                <p>
-                <ul>
-                    <li>Commercial Griddle / Flat-top Grill</li>
-                    <li>Melty cheese</li>
-                    <li>Vegetarian/Vegan Patties</li>
+            </article>
 
-                </ul>
-            </p>
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                
+            <!-- SECOND FOOD -->
+            <article class="cart-item">
 
-                </article>
+                <img src="./assets/images/burgerindex.jpg" alt="Burger" height="300" width="300">
 
-                <!-- third -->
-                 <article>
-                    <img src="./assets/images/friesindex.jpg" alt="Pizza" height="300" width="300">
-                <h2>Fries</h2>
-                <p>
-                <ul>
-                    <li>Regular Fries</li>
-                    <li>Sauce / Mayo</li>
-                    <li>Vegetarian/Vegan Patties</li>
+                <div class="cart-details">
+                    <h2>Classic Burger</h2>
 
-                </ul>
-                </p>
-                
-                <p>Rs.<del>499</del> / <strong>249</strong></p>
-                
-                 </article>
+                    <ul>
+                        <li>Commercial Griddle / Flat-top Grill</li>
+                        <li>Melty cheese</li>
+                        <li>Vegetarian/Vegan Patties</li>
+                    </ul>
+
+                    <p>Rs. <del>499</del> / <strong>249</strong></p>
+                </div>
+
+            </article>
+
+            <!-- THIRD FOOD -->
+            <article class="cart-item">
+
+                <img src="./assets/images/friesindex.jpg" alt="Fries" height="300" width="300">
+
+                <div class="cart-details">
+                    <h2>Fries</h2>
+
+                    <ul>
+                        <li>Regular Fries</li>
+                        <li>Sauce / Mayo</li>
+                        <li>Vegetarian/Vegan Patties</li>
+                    </ul>
+
+                    <p>Rs. <del>499</del> / <strong>249</strong></p>
+                </div>
+
+            </article>
+
+        </div>
+
+        <a href="./Menu.html" class="continue-shopping">Continue shopping</a>
+
+    </section>
+
+
+    <!-- ORDER SUMMARY -->
+
+    <section class="order-summary">
+
+        <h2>Order Details</h2>
+
+        <!-- COUPON SECTION -->
+        <div class="coupon-section">
+
+            <h3>Apply Coupon</h3>
+
+            <input type="text" placeholder="Enter coupon code">
+
+            <button>Apply Coupon</button>
+
+        </div>
+
+        <!-- PRICE DETAILS -->
+        <div class="summary-details">
+
+            <div class="summary-row">
+                <span>Subtotal :</span>
+                <span>Rs 500</span>
             </div>
 
-            <a href="./Menu.html"> Continue shopping</a>
-        </section>
-
-<!-- order Summery -->
-        <section>
-
-            <h2>Order Detais</h2>
-            <!-- cupon section -->
-             <div>
-                <h3>Apply Coupon</h3>
-                <input type="text " placeholder="Enter coupen code">
-                <button>Apply Coupon</button>
-             </div>
-
-             <div>
-                <div>
-                    <span>  Subtotal :</span>
-                    <span>Rs 500</span>
-                </div>
-
-                <div>
-                    <span>delivery charges</span>
-                    <span>Rs 40</span>
-                </div>
-                <div>
-                    <span>taxes and charges</span>
-                    <span> Rs 35</span>
-                </div>
-
-                <div>
-                    <span>Discount</span>
-                    <span>- Rs 50</span>
-                </div>
-
-                <hr>
-                 
-                <div>
-                    <strong>Total Amount </strong>
-                <strong>Rs .525 </strong>
-             </div>
-
-             <button>Proceed to check out</button>
-        </section>
-
-    <!-- delivery section -->
-        <section>
-            <h2>Delivery Address</h2>
-
-            <div>
-                <h3>Home</h3>
-                <p>p1- Itvedant ,FC road pune ,Maharashtra   </p>
-                <p>Phone No. +9775435678</p>
+            <div class="summary-row">
+                <span>Delivery charges</span>
+                <span>Rs 40</span>
             </div>
-        </section>
-    </main>
+
+            <div class="summary-row">
+                <span>Taxes and charges</span>
+                <span>Rs 35</span>
+            </div>
+
+            <div class="summary-row">
+                <span>Discount</span>
+                <span>- Rs 50</span>
+            </div>
+
+            <hr>
+
+            <div class="total-row">
+                <strong>Total Amount</strong>
+                <strong>Rs. 525</strong>
+            </div>
+
+            <button class="checkout-btn">Proceed to check out</button>
+
+        </div>
+
+    </section>
 
 
-      <footer>
+    <!-- DELIVERY SECTION -->
+
+    <section class="delivery-section">
+
+        <h2>Delivery Address</h2>
+
+        <div class="address-card">
+
+            <h3>Home</h3>
+
+            <p>P1- Itvedant, FC road Pune, Maharashtra</p>
+
+            <p>Phone No. +9775435678</p>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+       <footer class="footer-section">
         <div>
             <div>
-                <h3><img src="./assets/images/logo.jpg" alt="Food logo" height="20" width="20"><mark>BiteBox</mark></h3>
+                <h3 class="footer-logo"><img src="./assets/images/logo.jpg" alt="Food logo" height="20" width="20"><span>BiteBox</span></h3>
             </div>
         </div>
+     <div class="footer-div">
         <div>
             <h3>Quick Links</h3>
             <ul>
 
-                <li> <a href="./index.html"></a>Home</li>
-                <li><a href="./Menu.html"></a>Menu</li>
-                <li><a href="./About.html"></a>About</li>
-                <li><a href="./Services.html"></a>services</li>
-                <li><a href="./Contact.html"></a>Contact</li>
+                <li><a href="./index.html"> Home</a></li>
+                <li><a href="./Menu.html"> Menu</a></li>
+                <li><a href="./About.html">About</a></li>
+                <li><a href="./Services.html"> Services</a></li>
+                <li><a href="./Contact.html"> Contact</a></li>
             </ul>
         </div>
         <!-- link two -->
@@ -180,9 +218,10 @@
 
             </ul>
         </div>
+    </div>
         <hr>
         
-        <p>2026 BiteBox.  All Rights Reserved</p>
+        <p class="footer-last">2026 BiteBox. All Rights Reserved</p>
     </footer>
 
 </body>
