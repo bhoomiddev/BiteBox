@@ -585,7 +585,7 @@ main>hr {
     padding: 40px 6%;
     /* background-color: rgb(253, 146, 146);*/
 
-    max-width: 1500px;
+    /* max-width: 1500px;/// */
     margin: auto;
 
 
@@ -594,6 +594,7 @@ main>hr {
 .Menutitle-section {
 
     text-align: center;
+    font-size: 40px;
     color: darkmagenta;
 
 }
@@ -607,7 +608,7 @@ main>hr {
     /* background-color: rgb(253, 146, 146);*/
 
     gap: 25px;
-    max-width: 1500px;
+    /* max-width: 1500px; */
     margin: auto;
 
 
@@ -638,8 +639,24 @@ main>hr {
     color: darkmagenta;
     padding: 18px 15px 5px;
 
-}
 
+}
+.card-section{
+    background-color: #fff0df;
+    text-align: center;
+    color: black;
+
+}
+.card-section h2{
+    font-size: 35px;
+    color: darkmagenta;
+}
+.card-section p{
+    text-align: left;
+}
+.cards{
+    display: flex;
+}
 
 .Menu-para {
     padding: 5px 18px;
